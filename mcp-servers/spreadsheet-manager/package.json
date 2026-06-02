@@ -1,0 +1,13 @@
+{
+  "name": "spreadsheet-manager-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server para planilhas e dados tabulares — criar, consultar, filtrar e analisar dados CSV/JSON",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}

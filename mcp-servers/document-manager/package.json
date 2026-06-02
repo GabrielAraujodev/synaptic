@@ -1,0 +1,13 @@
+{
+  "name": "document-manager-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server para gerenciamento de documentos — criar, organizar, buscar e gerenciar arquivos",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
